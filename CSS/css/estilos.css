@@ -34,7 +34,7 @@ body {
 /* Estilos del párrafo */
 .hero p {
     /* Limitamos el ancho a 60 caracteres por línea (requisito clave) */
-    max-width: 60ch;
+    max-width: 60ch; 
     
     /* Centramos la caja del párrafo usando márgenes laterales automáticos (Pista 3) */
     margin-left: auto;

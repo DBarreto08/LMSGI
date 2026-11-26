@@ -1,0 +1,142 @@
+/* 1. Reset básico y variables */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-fondo: #3b141c;
+    --color-acento: #f3961c;
+    --color-texto: #ffffff;
+    --fuente-principal: "Courier New", Courier, monospace;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-principal);
+}
+/* =========================================
+   2. CONTENEDOR PRINCIPAL (HEADER)
+   ========================================= */
+.header {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* =========================================
+   3. BARRA DE NAVEGACIÓN (NAVBAR)
+   ========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+.logo {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: list-style; /* (o simplemente para quitar viñetas) */
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-link {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-acento);
+}
+/* =========================================
+   4. SECCIÓN DE BIENVENIDA (HERO)
+   ========================================= */
+.hero-section {
+    flex: 1;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 40px 0;
+}
+
+/* Columna izquierda: Textos y botones */
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.hero-subtitle {
+    font-family: var(--fuente-manuscrita);
+    color: var(--color-acento);
+    font-size: 2.2rem;
+    font-weight: bolder;
+    margin-bottom: 10px;
+}
+
+.hero-title {
+    font-size: 2.6rem;
+    font-weight: bold;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* Contenedor de botones */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--color-acento);
+    color: var(--color-fondo);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 12px 28px;
+    border-radius: 50px;
+    border: 2px solid transparent;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--color-texto);
+    border-color: var(--color-texto);
+}
+
+/* Columna derecha: Imagen */
+.hero-image-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+}
