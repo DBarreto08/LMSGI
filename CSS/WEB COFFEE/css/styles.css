@@ -9,13 +9,17 @@
     --color-fondo: #3b141c;
     --color-acento: #f3961c;
     --color-texto: #ffffff;
-    --fuente-principal: "Courier New", Courier, monospace;
+    --fuente-principal: "Kaushan Script", cursive;
+    --fuente-manuscrita: "Brush Script MT", cursive;
+    --fuente-secundaria: "Montains of Christmas", cursive;
 }
+
+
 
 body {
     background-color: var(--color-fondo);
     color: var(--color-texto);
-    font-family: var(--fuente-principal);
+     
 }
 /* =========================================
    2. CONTENEDOR PRINCIPAL (HEADER)
@@ -44,6 +48,7 @@ body {
     text-decoration: none;
     font-size: 1.8rem;
     font-weight: bold;
+    font-family: var(--fuente-principal);
 }
 
 .nav-menu {
@@ -95,6 +100,7 @@ body {
     font-weight: bold;
     line-height: 1.2;
     margin-bottom: 20px;
+    font-family: var(--fuente-secundaria);
 }
 
 .hero-description {
