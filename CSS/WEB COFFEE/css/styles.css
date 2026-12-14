@@ -95,7 +95,7 @@ body {
 }
 
 .hero-section {
-    flex: 1;
+    flex: 2;
     min-height: 85vh;
     display: flex;
     align-items: center;
@@ -221,7 +221,7 @@ body {
 /* ===== OUR MENU ===== */
 
 :root {
-    --color-fondo-menu: #252525;
+    --color-fondo-menu: #3b141c;
 }
 
 .menu {
@@ -233,6 +233,7 @@ body {
 .menu-container {
     max-width: 1300px;
     margin: 0 auto;
+    blackground-color: var(--color-fondo-menu);
 }
 
 .menu-title {
@@ -282,7 +283,57 @@ body {
     line-height: 1.6;
     max-width: 280px;
 }
+/* ===== GALLERY ===== */
 
+:root {
+    --color-fondo-gallery: #3b141c;
+    --color-texto-gallery: #f9f4f4;
+    --gap-galeria: 30px;
+}
+
+.gallery {
+    background-color: var(--color-fondo-gallery);
+    color: var(--color-texto-gallery);
+    padding: 100px 20px;
+}
+
+.gallery-container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.gallery-title {
+    font-size: 2.4rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gap-galeria);
+    bluckground-color: var(--color-fondo-gallery);
+}
+
+.gallery-item {
+    width: calc((100% - 2 * var(--gap-galeria)) / 3);
+    overflow: hidden;
+}
+
+.gallery-image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.gallery-image:hover {
+    transform: scale(1.05);
+}
 
 @media (max-width: 768px) {
     
